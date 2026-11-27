@@ -1,20 +1,5 @@
 # 🌐 NetWatch — Network Monitoring Tool
 
-\<p align="center">
-&#x20; \<strong>Monitor. Analyze. Stay Connected.\</strong>
-&#x20; \<br/>
-&#x20; A Python-powered network monitoring platform for tracking website availability, local network devices, and connection performance.
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit\&logoColor=white)" alt="Streamlit"/>
-&#x20; \<img src="[https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite\&logoColor=white)" alt="SQLite"/>
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" alt="Status"/>
-\</p>
-
----
-
 ## 📌 Overview
 
 **NetWatch** is a network monitoring application built with Python and Streamlit that helps users monitor the availability and performance of websites and local network devices.
@@ -40,7 +25,6 @@ Whether monitoring an external website or checking the availability of a local W
 
 ## 🛠️ Technology Stack
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,sqlite](https://skillicons.dev/icons?i=python,sqlite)" alt="Technology icons"/> \</p>
 
 | Technology  | Application                        |
 | ----------- | ---------------------------------- |
@@ -175,12 +159,6 @@ The test module covers monitoring functionality.
 - Monitoring multiple network devices
 - Historical uptime and availability reports
 
-## 🎯 Project Status
-
-\<p>   \<img src="[https://img.shields.io/badge/Core_Monitoring-Complete-success](https://img.shields.io/badge/Core_Monitoring-Complete-success)" alt="Core monitoring"/>   \<img src="[https://img.shields.io/badge/Dashboard-Complete-success](https://img.shields.io/badge/Dashboard-Complete-success)" alt="Dashboard"/>   \<img src="[https://img.shields.io/badge/CSV_Export-Complete-success](https://img.shields.io/badge/CSV_Export-Complete-success)" alt="CSV export"/> \</p>
-
-The core monitoring system, interactive dashboard, target management, SQLite history, response-time visualization, and CSV export have been implemented and tested.
-
 ## 👩‍💻 Author
 
 **Veronika S.**
@@ -190,9 +168,3 @@ B.Tech — Computer Science and Engineering
 **GitHub:** [@Vero1410](https://github.com/Vero1410)
 
 ---
-
-\<p align="center">
-&#x20; \<strong>NetWatch — Keeping an eye on your network.\</strong>
-&#x20; \<br/>
-&#x20; If you find this project interesting, consider giving it a ⭐ on GitHub!
-\</p>
