@@ -1,73 +1,155 @@
-# NetWatch — Network Monitoring Tool
+# NetWatch – Network Monitoring Tool
 
-A Python + Streamlit dashboard for checking website availability and local network host reachability.
+A Python-based network monitoring application that tracks website availability, local network device reachability, and response times through an interactive Streamlit dashboard.
+
+## Overview
+
+NetWatch is a network monitoring tool designed to monitor both external websites and local network devices from your computer.
+
+It provides real-time connectivity checks, response-time measurements, monitoring history, and visual analytics to help users understand network availability and performance.
 
 ## Features
-- HTTP/HTTPS website checks with status code and response time
-- Local host reachability using the system `ping` command
-- SQLite storage for monitoring history
-- Overview dashboard, latency trend and CSV export
-- Add/remove targets from the UI
-- Works on Windows, macOS and Linux (ping flags are selected by OS)
 
-## Requirements
-- Python 3.10 or newer
-- VS Code
-- Internet access for website checks
+- **Website Monitoring:** Check the availability of websites using HTTP/HTTPS requests.
+- **Local Network Monitoring:** Monitor local devices such as Wi-Fi routers using IP addresses and ping.
+- **Live Status Monitoring:** Identify whether monitored targets are ONLINE or OFFLINE.
+- **Response-Time Tracking:** Measure and visualize network response times.
+- **Interactive Dashboard:** View network health and monitoring statistics through Streamlit.
+- **Monitoring History:** Store and review previous monitoring results.
+- **Response-Time Visualization:** Analyze performance trends using interactive charts.
+- **CSV Export:** Download monitoring records for further analysis.
+- **Target Management:** Add and delete monitoring targets.
+- **SQLite Database:** Store monitoring records locally.
 
-## Run in VS Code (Windows PowerShell)
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Interactive dashboard |
+| SQLite | Local database |
+| Pandas | Data handling |
+| Plotly | Data visualization |
+| Requests | Website availability checks |
+| Ping | Local host connectivity checks |
+
+## Project Structure
+
+```text
+NetWatch/
+│
+├── tests/
+│   └── test_monitor.py
+│
+├── .gitignore
+├── app.py
+├── database.py
+├── monitor.py
+├── netwatch.db
+├── README.md
+├── requirements.txt
+└── venv/
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/NetWatch.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd NetWatch
+```
+
+### 3. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the virtual environment
+
+**Windows PowerShell:**
 
 ```powershell
-# 1. Open the NetWatch folder in VS Code
-# 2. Create and activate a virtual environment
-py -m venv .venv
-.venv\Scripts\Activate.ps1
+.\venv\Scripts\Activate.ps1
+```
 
-# If PowerShell blocks activation, run:
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.venv\Scripts\Activate.ps1
+**Windows Command Prompt:**
 
-# 3. Install dependencies
-python -m pip install --upgrade pip
+```cmd
+venv\Scripts\activate
+```
+
+### 5. Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-# 4. Start the dashboard
+### 6. Run the application
+
+```bash
 streamlit run app.py
 ```
 
-The browser dashboard normally opens at `http://localhost:8501`.
+The application will open in your browser, usually at:
 
-## First demo
-1. Open **Targets** and add `https://www.google.com` as a Website.
-2. Add your router IP (often `192.168.1.1`) as a Host. Use the actual gateway address for your network.
-3. Click **Run checks now** in the sidebar.
-4. Return to Overview to show status and latency.
-5. Open History and export the CSV.
-
-## How it works
-- Website: sends an HTTP GET request and records HTTP status + elapsed time.
-- Host: sends one ICMP ping using the computer's native ping utility.
-- Database: stores targets and check results in `netwatch.db` in the project directory.
-
-## Important limitations
-- This starter version runs checks when you click **Run checks now**; it is not a continuously running 24/7 monitoring agent.
-- Host reachability depends on ICMP being allowed. Some devices/firewalls block ping even when the device is working.
-- Website availability is measured from the computer running NetWatch.
-- The availability percentage on the overview is a snapshot of the latest result per target, not historical uptime SLA.
-- Do not scan networks or hosts unless you own them or have permission.
-
-## Tests
-```powershell
-pytest -q
+```text
+http://localhost:8501
 ```
 
-## GitHub upload
-```powershell
-git init
-git add .
-git commit -m "Build NetWatch network monitoring dashboard"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/NetWatch.git
-git push -u origin main
+## How to Use
+
+1. Launch the NetWatch application.
+2. Navigate to the Targets section.
+3. Add a website URL or local network IP address.
+4. Select the appropriate target type.
+5. Click **Run checks now** to perform connectivity checks.
+6. View the target status and response time on the dashboard.
+7. Open the History section to review previous monitoring results.
+8. Analyze response-time trends through the chart.
+9. Download monitoring records using the CSV export option.
+
+## Sample Monitoring Results
+
+| Target | Type | Status | Result |
+|---|---|---|---|
+| WiFi Router | Host | ONLINE | Ping successful |
+| Google | Website | ONLINE | HTTP 200 |
+
+*Sample results from local project testing. Actual response times and availability may vary.*
+
+## Testing
+
+The project includes a separate test directory:
+
+```text
+tests/
+└── test_monitor.py
 ```
-Create an empty repository named `NetWatch` on GitHub first. Do not commit `netwatch.db`, `.venv`, passwords or API keys.
+
+This file contains tests for the monitoring functionality.
+
+## Future Enhancements
+
+- Automated periodic monitoring
+- Email or desktop notifications for downtime
+- More detailed network performance analytics
+- Multi-device monitoring
+- Historical uptime reports
+
+## Project Status
+
+**Completed:** Core monitoring functionality, Streamlit dashboard, target management, SQLite history, response-time visualization, and CSV export.
+
+## Author
+
+**Veronika S.**
+
+B.Tech – Computer Science and Engineering Student
+
